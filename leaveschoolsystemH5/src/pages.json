@@ -1,0 +1,197 @@
+{
+  "pages": [
+    {
+      "path": "pages/common/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/common/role-select/index",
+      "style": {
+        "navigationBarTitleText": "选择角色"
+      }
+    },
+    {
+      "path": "pages/student/home/index",
+      "style": {
+        "navigationBarTitleText": "离校首页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/student/home/barcode",
+      "style": {
+        "navigationBarTitleText": "个人身份码"
+      }
+    },
+    {
+      "path": "pages/student/process/index",
+      "style": {
+        "navigationBarTitleText": "离校办理"
+      }
+    },
+    {
+      "path": "pages/student/process/info-confirm",
+      "style": {
+        "navigationBarTitleText": "信息确认"
+      }
+    },
+    {
+      "path": "pages/student/checkout/index",
+      "style": {
+        "navigationBarTitleText": "退寝服务"
+      }
+    },
+    {
+      "path": "pages/student/chatbot/index",
+      "style": {
+        "navigationBarTitleText": "离校小助手"
+      }
+    },
+    {
+      "path": "pages/student/completion/index",
+      "style": {
+        "navigationBarTitleText": "办结单"
+      }
+    },
+    {
+      "path": "pages/student/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/teacher/home/index",
+      "style": {
+        "navigationBarTitleText": "工作台",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/teacher/process/index",
+      "style": {
+        "navigationBarTitleText": "办理中心",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/teacher/checkout/index",
+      "style": {
+        "navigationBarTitleText": "退寝管理",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/teacher/report/index",
+      "style": {
+        "navigationBarTitleText": "统计"
+      }
+    },
+    {
+      "path": "pages/teacher/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/teacher/student-detail/index",
+      "style": {
+        "navigationBarTitleText": "学生办理详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/teacher/checkout/detail",
+      "style": {
+        "navigationBarTitleText": "退寝确认"
+      }
+    },
+    {
+      "path": "pages/teacher/checkout/batch",
+      "style": {
+        "navigationBarTitleText": "统一退寝"
+      }
+    },
+    {
+      "path": "pages/teacher/checkout/delay",
+      "style": {
+        "navigationBarTitleText": "延迟离校登记"
+      }
+    },
+    {
+      "path": "pages/teacher/process-handlers/library/index",
+      "style": {
+        "navigationBarTitleText": "图书馆业务办理"
+      }
+    },
+    {
+      "path": "pages/teacher/process-handlers/finance/index",
+      "style": {
+        "navigationBarTitleText": "财务清算"
+      }
+    },
+    {
+      "path": "pages/teacher/process-handlers/completion/index",
+      "style": {
+        "navigationBarTitleText": "离校办结办理"
+      }
+    },
+    {
+      "path": "pages/teacher/process-handlers/generic/index",
+      "style": {
+        "navigationBarTitleText": "环节办理"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "离校管理系统",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#999999",
+    "selectedColor": "#07c160",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/student/home/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/student/process/index",
+        "text": "办理",
+        "iconPath": "static/tabbar/process.png",
+        "selectedIconPath": "static/tabbar/process-active.png"
+      },
+      {
+        "pagePath": "pages/student/checkout/index",
+        "text": "退寝",
+        "iconPath": "static/tabbar/checkout.png",
+        "selectedIconPath": "static/tabbar/checkout-active.png"
+      },
+      {
+        "pagePath": "pages/student/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine-active.png"
+      }
+    ]
+  },
+  "condition": {
+    "current": 0,
+    "list": [
+      {
+        "name": "",
+        "path": "",
+        "query": ""
+      }
+    ]
+  }
+}
